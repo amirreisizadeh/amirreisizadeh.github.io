@@ -1,200 +1,108 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Amir Reisizadeh</title>
-    <meta property="og:locale" content="en-US">
-    <meta property="og:site_name" content="Home">
-    <meta property="og:title" content="Amir Reisizadeh">
-    <meta property="og:url" content="https://amirreisizadeh.github.io/">
-    <meta property="og:description" content="About me">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #fcfcfc;
-            color: #333;
-            line-height: 1.6;
-            font-size: 18px;
-        }
-        .masthead {
-            background-color: #fcfcfc;
-            padding: 20px 0;
-            border-bottom: 1px solid #e0e0e0;
-        }
-        .masthead-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding-left: 10%;
-            padding-right: 5%;
-            display: flex;
-            justify-content: flex-start;
-        }
-        .masthead a {
-            color: #333;
-            text-decoration: none;
-            font-size: 18px;
-            margin: 0 15px;
-        }
-        .masthead a:hover {
-            text-decoration: underline;
-        }
-        .main {
-            display: flex;
-            max-width: 1200px;
-            margin: 20px auto;
-            padding-left: 10%;
-            padding-right: 5%;
-        }
-        .sidebar {
-            width: 25%;
-            padding: 20px;
-            position: sticky;
-            top: 20px;
-            align-self: flex-start;
-        }
-        .photo-container {
-            width: 200px;
-            height: 200px;
-            overflow: hidden;
-            border-radius: 50%;
-            margin: 0 auto 10px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .photo-container img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: cover;
-        }
-        .sidebar h3 {
-            margin: 10px 0;
-            text-align: center;
-            font-size: 20px;
-        }
-        .sidebar p {
-            text-align: center;
-            font-size: 16px;
-            color: #666;
-        }
-        .sidebar .social-icons {
-            list-style: none;
-            padding: 0;
-            text-align: left;
-        }
-        .sidebar .social-icons li {
-            margin: 5px 0;
-        }
-        .sidebar .social-icons a {
-            color: #2c3e50;
-            text-decoration: none;
-            font-size: 16px;
-        }
-        .sidebar .social-icons a:hover {
-            color: #2980b9;
-        }
-        .sidebar .social-icons i {
-            margin-right: 8px;
-            width: 20px;
-            text-align: center;
-        }
-        .content {
-            width: 75%;
-            padding: 20px;
-        }
-        .content h1 {
-            font-size: 28px;
-            margin-bottom: 20px;
-        }
-        .content h2 {
-            font-size: 22px;
-            margin-top: 20px;
-        }
-        .content p, .content ul {
-            margin: 10px 0;
-        }
-        .content a {
-            color: #2980b9;
-            text-decoration: none;
-        }
-        .content a:hover {
-            text-decoration: underline;
-        }
-
-        /* Mobile adjustments */
-        @media (max-width: 768px) {
-            .masthead {
-                padding: 15px 0;
-            }
-            .masthead-container {
-                padding-left: 5%;
-                padding-right: 5%;
-                justify-content: center;
-            }
-            .masthead a {
-                display: inline-block;
-                margin: 5px 10px;
-            }
-            .main {
-                flex-direction: column;
-                padding-left: 5%;
-                padding-right: 5%;
-            }
-            .sidebar {
-                width: 100%;
-                position: static;
-                padding: 10px;
-            }
-            .photo-container {
-                width: 150px;
-                height: 150px;
-                margin: 0 auto;
-            }
-            .content {
-                width: 100%;
-                padding: 10px;
-            }
-            .sidebar .social-icons {
-                text-align: center;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amir Reisizadeh</title>
+  <meta name="description" content="Amir Reisizadeh — AI research scientist working on efficient and scalable training and fine-tuning of large models.">
+  <meta property="og:title" content="Amir Reisizadeh">
+  <meta property="og:description" content="AI research scientist — efficient and scalable training and fine-tuning of large models.">
+  <meta property="og:url" content="https://amirreisizadeh.github.io/">
+  <meta property="og:image" content="https://amirreisizadeh.github.io/amir.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Roboto:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-    <div class="masthead">
-        <div class="masthead-container">
-            <a href="https://amirreisizadeh.github.io/">Home</a>
-            <a href="/research.html">Research & Publications</a>
-        </div>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="index.html">Amir Reisizadeh</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">About me</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="research.html">Publications</a>
+        <a href="research.html#topics">Research Topics</a>
+      </div>
+      <div class="nav-tools">
+        <a class="icon-btn" href="https://github.com/amirreisizadeh" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      </div>
     </div>
+  </nav>
 
-    <div class="main">
-        <div class="sidebar">
-            <div class="photo-container">
-                <img src="/amir.jpg" alt="Amir Reisizadeh">
-            </div>
-            <h3>Amir Reisizadeh</h3>
-            <p>Postdoctoral Associate at MIT</p>
-            <ul class="social-icons">
-                <li><a href="https://scholar.google.com/citations?hl=en&user=1h3BQLEAAAAJ"><i class="fas fa-graduation-cap"></i>Google Scholar</a></li>
-                <li><a href="mailto:amir.reisizadeh@gmail.com"><i class="fas fa-envelope"></i>Email</a></li>
-                <li><a href="https://github.com/amirreisizadeh"><i class="fab fa-github"></i>GitHub</a></li>
+  <main class="container">
+    <section class="about">
+      <!-- Left: profile -->
+      <aside class="profile">
+        <img class="avatar" src="amir.jpg" alt="Amir Reisizadeh">
+        <h2 class="name">Amir Reisizadeh</h2>
+        <p class="role">AI Research Scientist<br>Efficient Training of Large Models</p>
+        <p class="org">Previously <a href="https://lids.mit.edu/">MIT LIDS</a></p>
+        <ul class="socials">
+          <li><a href="mailto:amir.reisizadeh@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=1h3BQLEAAAAJ" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a></li>
+          <li><a href="https://github.com/amirreisizadeh" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/amir-reisizadeh/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+        </ul>
+        <a class="cv-btn" href="AmirR_CV_Dec2026.pdf"><i class="fas fa-file-pdf"></i> Download CV</a>
+      </aside>
+
+      <!-- Right: about -->
+      <div class="content">
+        <h1 class="page-title">About me</h1>
+        <p>I am an AI research scientist specializing in efficient and scalable training and fine-tuning of large models. My work combines theoretical foundations in optimization with large-scale empirical evaluation to make model training faster, cheaper and better understood. I have authored 30+ papers in top AI/ML venues (NeurIPS, ICML, AISTATS) with 3,000+ citations.</p>
+        <p>Most recently I was a Postdoctoral Associate at the Laboratory for Information and Decision Systems (LIDS) at MIT, working with Prof. <a href="https://www.mit.edu/~asuman/">Asu Ozdaglar</a> and Prof. <a href="https://jadbabaie.mit.edu/">Ali Jadbabaie</a>. There I developed <a href="https://arxiv.org/abs/2602.07218">CoLoRA</a>, a collaborative fine-tuning framework that jointly trains shared and personalized LoRA-type adapters (ICML 2026), and spectrum-aware adaptive optimizers that exploit emergent low-rank structure in training.</p>
+        <p>I received my Ph.D. in Electrical and Computer Engineering from UC Santa Barbara, advised by Prof. <a href="https://web.ece.ucsb.edu/~ramtin/">Ramtin Pedarsani</a>, where I worked on distributed and federated learning — including <a href="https://proceedings.mlr.press/v108/reisizadeh20a">FedPAQ</a>, a communication-efficient federated learning method with 1,400+ citations. I was a Finalist in the Qualcomm Innovation Fellowship in 2019.</p>
+        <p>Over the years I have enjoyed collaborating closely with Prof. <a href="https://sites.utexas.edu/mokhtari/">Aryan Mokhtari</a>, Prof. <a href="https://www.seas.upenn.edu/~hassani/">Hamed Hassani</a>, Prof. <a href="https://www.cse.cuhk.edu.hk/~farnia/">Farzan Farnia</a>, and Prof. <a href="https://www.avestimehr.com/">Salman Avestimehr</a>.</p>
+
+        <div class="two-col">
+          <div>
+            <h2 class="section-title">Interests</h2>
+            <ul class="interests">
+              <li>Efficient training &amp; fine-tuning of large models</li>
+              <li>Optimization for machine learning</li>
+              <li>Parameter-efficient fine-tuning (LoRA)</li>
+              <li>Distributed &amp; federated learning</li>
+              <li>Training dynamics of Transformers</li>
             </ul>
+          </div>
+          <div>
+            <h2 class="section-title">Education</h2>
+            <ul class="icon-list">
+              <li><i class="fas fa-graduation-cap"></i><span>Ph.D. in Electrical &amp; Computer Engineering, 2021<span class="sub">University of California, Santa Barbara</span></span></li>
+              <li><i class="fas fa-graduation-cap"></i><span>M.Sc. in Electrical Engineering, 2016<span class="sub">University of California, Los Angeles</span></span></li>
+              <li><i class="fas fa-graduation-cap"></i><span>B.Sc. in Electrical Engineering, 2014<span class="sub">Sharif University of Technology</span></span></li>
+            </ul>
+          </div>
         </div>
 
-        <div class="content">
-            <p>I'm a Postdoctoral Associate at the Laboratory for Information and Decision Systems (LIDS) at the Massachusetts Institute of Technology (MIT) privileged to be working with Prof. <a href="https://www.mit.edu/~asuman/">Asu Ozdaglar</a> and Prof. <a href="https://jadbabaie.mit.edu/">Ali Jadbabaie</a>. I received my Ph.D. in Electrical Engineering from the University of California, Santa Barbara (UCSB) in 2021, fortunate to be advised by Prof. <a href="https://web.ece.ucsb.edu/~ramtin/">Ramtin Pedarsani</a>.</p>
-            
-            <p>Before that, I received my master's degree from the University of California, Los Angeles (UCLA) in 2016 and my bachelor's degree from Sharif University of Technology in 2013 in Electrical Engineering. In 2019, I was a Finalist in the Qualcomm Innovation Fellowship.</p>
+        <h2 class="section-title" id="experience">Experience</h2>
+        <ul class="timeline">
+          <li>
+            <div class="when">Sept. 2021 – Aug. 2026</div>
+            <div class="what">Postdoctoral Associate · MIT, LIDS</div>
+            <div class="desc">Collaborative LoRA fine-tuning for foundation models (CoLoRA); spectrum-aware AdaGrad/Shampoo-type optimizers; clustered data heterogeneity in distributed learning.</div>
+          </li>
+          <li>
+            <div class="when">2024 – 2025</div>
+            <div class="what">Research Mentor &amp; Instructor · MIT SERC</div>
+            <div class="desc">Led instruction and supervised research projects on fairness in large language models.</div>
+          </li>
+          <li>
+            <div class="when">2017 – 2021</div>
+            <div class="what">Graduate Student Researcher · UC Santa Barbara</div>
+            <div class="desc">Distributed and federated learning frameworks for personalization, data and system heterogeneity, coded computing, communication efficiency and gradient aggregation.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-            <p>During the years, I have enjoyed collaborating closely with Prof. <a href="https://sites.utexas.edu/mokhtari/">Aryan Mokhtari</a>, Prof. <a href="https://www.seas.upenn.edu/~hassani/">Hamed Hassani</a>, Prof. <a href="https://www.cse.cuhk.edu.hk/~farnia/">Farzan Farnia</a>, and Prof. <a href="https://www.avestimehr.com/">Salman Avestimehr</a>.</p>
-            
-            <p>My current research focuses on optimization for machine learning and deep learning theory.</p>
-        </div>
-    </div>
+  <footer class="footer">
+    © 2026 Amir Reisizadeh · <a href="mailto:amir.reisizadeh@gmail.com">amir.reisizadeh@gmail.com</a>
+  </footer>
 </body>
 </html>
