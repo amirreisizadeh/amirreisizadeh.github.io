@@ -28,9 +28,9 @@ html.dark {
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.75;
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.7;
   color: var(--text);
   background: var(--bg);
   transition: background 0.2s, color 0.2s;
@@ -58,7 +58,7 @@ h1, h2, h3 { color: var(--heading); }
   gap: 8px 32px;
 }
 .brand {
-  font-weight: 700;
+  font-weight: 600;
   font-size: 22px;
   color: var(--heading);
 }
@@ -71,7 +71,7 @@ h1, h2, h3 { color: var(--heading); }
   font-size: 16px;
 }
 .nav-links a { color: var(--text); }
-.nav-links a.active { color: var(--link); font-weight: 700; }
+.nav-links a.active { color: var(--link); font-weight: 600; }
 .nav-links a:hover { color: var(--link); text-decoration: none; }
 .nav-tools { display: flex; gap: 6px; }
 .icon-btn {
@@ -113,22 +113,22 @@ h1, h2, h3 { color: var(--heading); }
   margin: 0 auto;
 }
 .profile .name {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 500;
   font-size: 38px;
   line-height: 1.2;
   margin: 24px 0 8px;
 }
 .profile .role {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 300;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
   font-size: 20px;
   line-height: 1.35;
   color: var(--text-muted);
   margin: 0;
 }
 .profile .org {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 20px;
   margin: 10px 0 0;
 }
@@ -164,15 +164,15 @@ h1, h2, h3 { color: var(--heading); }
 
 /* ---------- Content column ---------- */
 .page-title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 500;
   font-size: 52px;
   line-height: 1.1;
   margin: 0 0 20px;
 }
 .content p { margin: 0 0 20px; }
 .section-title {
-  font-weight: 700;
+  font-weight: 600;
   font-size: 28px;
   margin: 40px 0 16px;
 }
@@ -207,7 +207,7 @@ h1, h2, h3 { color: var(--heading); }
   background: var(--link);
 }
 .timeline .when { font-size: 15px; color: var(--text-muted); }
-.timeline .what { font-weight: 700; color: var(--heading); }
+.timeline .what { font-weight: 600; color: var(--heading); }
 .timeline .desc { font-size: 16px; margin-top: 4px; }
 
 /* ---------- Publications ---------- */
@@ -227,7 +227,7 @@ h1, h2, h3 { color: var(--heading); }
   border-bottom: 1px solid var(--border);
   line-height: 1.5;
 }
-.pub .title { font-weight: 700; color: var(--heading); }
+.pub .title { font-weight: 600; color: var(--heading); }
 .pub .venue { font-size: 16px; color: var(--text-muted); margin-top: 2px; }
 .pub .links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
 .pub .links a {
@@ -268,5 +268,5 @@ h1, h2, h3 { color: var(--heading); }
   .two-col { grid-template-columns: 1fr; gap: 0; }
   .nav-links { order: 3; flex-basis: 100%; padding-bottom: 10px; }
   .nav-tools { margin-left: auto; }
-  body { font-size: 17px; }
+  body { font-size: 18px; }
 }
