@@ -5,8 +5,8 @@
   --text: rgba(0, 0, 0, 0.8);
   --text-muted: rgba(0, 0, 0, 0.54);
   --heading: rgba(0, 0, 0, 0.87);
-  --link: #1565c0;
-  --link-hover: #0d47a1;
+  --link: #6b1218;
+  --link-hover: #4a0c10;
   --border: #e8e8e8;
   --shadow: 0 0.125rem 0.25rem 0 rgba(0, 0, 0, 0.11);
   --card: #f7f8fa;
@@ -17,8 +17,8 @@ html.dark {
   --text: rgba(255, 255, 255, 0.82);
   --text-muted: rgba(255, 255, 255, 0.58);
   --heading: rgba(255, 255, 255, 0.92);
-  --link: #6aaaf5;
-  --link-hover: #9cc7ff;
+  --link: #e2737c;
+  --link-hover: #f0a0a6;
   --border: #2c3038;
   --shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
   --card: #1f2228;
